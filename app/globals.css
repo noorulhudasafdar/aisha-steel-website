@@ -1,0 +1,121 @@
+
+@import "tailwindcss";
+
+/* ==============================
+   AISHA STEEL - DESIGN SYSTEM
+================================ */
+
+:root {
+  --background: #101315;
+  --foreground: #f5f5f5;
+  --accent: #e87532;
+  --muted: #92999e;
+  --surface: #191e21;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+/* ==============================
+   GLOBAL STYLING
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==============================
+   CUSTOM SELECTION
+================================ */
+
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* ==============================
+   CUSTOM SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101315;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e87532;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff9859;
+}
+
+/* ==============================
+   LINKS & BUTTONS
+================================ */
+
+a {
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==============================
+   IMAGE BEHAVIOUR
+================================ */
+
+img {
+  max-width: 100%;
+}
+
+/* ==============================
+   SMOOTH INTERACTIONS
+================================ */
+
+a,
+button {
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 70px;
+  }
+}
